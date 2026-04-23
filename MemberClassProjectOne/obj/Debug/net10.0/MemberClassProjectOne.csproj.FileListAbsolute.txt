@@ -1,0 +1,14 @@
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.GeneratedMSBuildEditorConfig.editorconfig
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.AssemblyInfoInputs.cache
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.AssemblyInfo.cs
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.csproj.CoreCompileInputs.cache
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/bin/Debug/net10.0/MemberClassProjectOne
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/bin/Debug/net10.0/MemberClassProjectOne.deps.json
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/bin/Debug/net10.0/MemberClassProjectOne.runtimeconfig.json
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/bin/Debug/net10.0/MemberClassProjectOne.dll
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/bin/Debug/net10.0/MemberClassProjectOne.pdb
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.dll
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/refint/MemberClassProjectOne.dll
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.pdb
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/MemberClassProjectOne.genruntimeconfig.cache
+/Users/azzuranindyaputri/Documents/Pemrograman/MemberClassProjectOne/obj/Debug/net10.0/ref/MemberClassProjectOne.dll
